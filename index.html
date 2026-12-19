@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<title>Girish & Ambika — Wedding Invitation</title>
+<meta name="description" content="With the blessings of our elders, we invite you to the wedding of Girish and Ambika (Lakshmi), 28 December 2026, Chittavadgi Anjaneya Swamy Temple, Hosapete.">
+<meta property="og:title" content="Girish & Ambika — Wedding Invitation">
+<meta property="og:description" content="28 December 2026 · 12:05 PM · Chittavadgi, Hosapete">
+<meta name="theme-color" content="#0b3f47">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Josefin+Sans:wght@400;600&family=Noto+Serif+Kannada:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0b3f47;--teal:#1a7f8a;--mint:#dff0ee;--gold:#d4a548;--ivory:#fbf6ea;--rose:#c2273d;--ink:#10343a;--muted:#5b7b7e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Josefin Sans","Noto Serif Kannada",sans-serif;line-height:1.7;text-align:center;overflow-x:hidden}
+body.lock{overflow:hidden}
+[hidden]{display:none!important}
+[data-lang=kn] .en,[data-lang=en] .kn{display:none}
+.kn{font-family:"Noto Serif Kannada",serif}
+.disp{font-family:"Cormorant Garamond","Noto Serif Kannada",serif;font-weight:600}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* petals */
+.petal{position:fixed;top:-6vh;z-index:55;pointer-events:none;border-radius:0 100% 0 100%;opacity:.9;animation:fall var(--t) linear var(--w) infinite}
+@keyframes fall{0%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(var(--dx),55vh,0) rotate(260deg)}100%{transform:translate3d(calc(var(--dx)*-.6),112vh,0) rotate(540deg)}}
+/* intro: 3D card */
+#intro{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 40%,#1a7f8a,var(--deep) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:opacity 1s ease,transform 1s ease}
+#intro.done{opacity:0;transform:scale(1.25);pointer-events:none}
+.tag{color:#bfe3e0;letter-spacing:.2em;font-size:.75rem;text-transform:uppercase;margin:0}
+.book{width:min(72vw,320px);aspect-ratio:3/4.2;perspective:1500px;position:relative;cursor:pointer;filter:drop-shadow(0 24px 30px rgba(0,0,0,.45))}
+.inner{position:absolute;inset:0;background:var(--ivory);border:3px double var(--gold);border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;color:var(--deep);gap:6px}
+.inner .om{color:var(--gold);font-size:2rem;line-height:1}
+.inner h2{margin:4px 0;font-size:2rem;line-height:1.1;color:var(--teal)}
+.inner small{color:var(--muted);font-size:.75rem}
+.cover{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.8s cubic-bezier(.6,0,.2,1)}
+.opened .cover{transform:rotateY(-172deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;border:3px solid var(--gold);display:flex;align-items:center;justify-content:center}
+.front{background:repeating-linear-gradient(45deg,#1f8b97 0 10px,#1a7f8a 10px 20px);box-shadow:inset 0 0 0 8px #1a7f8a,inset 0 0 0 9px var(--gold)}
+.back{transform:rotateY(180deg);background:linear-gradient(135deg,#0f5560,#0b3f47)}
+.medal{width:62%;aspect-ratio:1;border-radius:50%;border:2px solid var(--gold);background:radial-gradient(circle,#2a97a3,#14646f);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold);box-shadow:0 0 0 6px #1a7f8a,0 0 0 7px var(--gold)}
+.medal b{font-size:3rem;line-height:1}
+.medal span{font-size:.8rem}
+.opener{background:var(--gold);color:var(--deep);border:0;padding:12px 28px;border-radius:30px;font-weight:600;letter-spacing:.05em}
+.opened~.opener{visibility:hidden}
+#skip{position:absolute;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);background:none;border:1px solid #ffffff66;color:#fff;padding:6px 14px;font-size:.8rem;border-radius:20px}
+#music{position:fixed;right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);z-index:60;background:var(--ivory);border:1px solid var(--gold);border-radius:20px;padding:6px 14px;font-size:.8rem;color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+#intro .tag+.book{margin-top:0}
+/* header */
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 8px) 18px 8px;background:rgba(11,63,71,.94);backdrop-filter:blur(8px);color:var(--ivory)}
+header .brand{font-style:italic;font-size:1.25rem;color:var(--gold)}
+header nav{display:flex;gap:6px}
+header nav a{color:var(--ivory);text-decoration:none;font-size:.8rem;padding:4px 12px;border:1px solid #ffffff33;border-radius:20px}
+header button{background:none;border:0;color:var(--ivory);font-size:.8rem;padding:4px 6px}
+@media(max-width:640px){header nav{display:none}}
+/* hero */
+.hero{position:relative;min-height:100vh;padding:70px 22px 80px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 50% 0,var(--mint),var(--ivory) 65%)}
+.hero::before,.hero::after{content:"";position:absolute;left:0;right:0;height:26px;background:radial-gradient(circle at 50% 0,var(--teal) 0 10px,transparent 11px) 0 0/28px 26px repeat-x}
+.hero::before{top:0}.hero::after{bottom:0;transform:scaleY(-1)}
+.in{position:relative;max-width:560px}
+.mono{position:relative;width:132px;height:132px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:2.4rem;color:var(--teal);font-style:italic}
+.mono i{position:absolute;inset:0;border-radius:50%;border:2px dashed var(--gold)}
+.mono u{position:absolute;inset:10px;border-radius:50%;border:1px solid var(--teal);opacity:.5;text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.mono i{animation:spin 24s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.lead{color:var(--muted);font-size:.95rem;margin:10px 0}
+.names{margin:6px 0;font-size:clamp(3rem,13vw,5.6rem);line-height:1.05;color:var(--deep)}
+.sub{font-size:.88rem;color:var(--muted);margin:0 0 6px}
+.heart{color:var(--rose);font-size:1.6rem;margin:4px 0}
+.date{margin-top:18px;font-size:1.5rem;color:var(--teal)}
+.hint{display:inline-block;margin-top:14px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+/* countdown */
+.dark{background:linear-gradient(180deg,var(--deep),#0f5560);color:var(--ivory);padding:90px 20px}
+.dark h3{margin:6px 0 8px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.2}
+.dark p{color:#bfe3e0;margin:6px 0}
+.count{display:flex;justify-content:center;gap:clamp(8px,2.5vw,22px);margin:30px 0 8px;perspective:600px}
+.tile{min-width:clamp(62px,19vw,96px);padding:12px 0 8px;background:linear-gradient(#134f58 50%,#0e434b 50%);border:1px solid #ffffff22;border-radius:10px;position:relative;box-shadow:0 8px 18px rgba(0,0,0,.3)}
+.tile::after{content:"";position:absolute;left:0;right:0;top:46%;height:1px;background:#00000066}
+.tile b{display:block;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(2.2rem,9vw,3.8rem);line-height:1.1}
+.tile b.flip{animation:flip .55s ease-out}
+@keyframes flip{from{transform:rotateX(-90deg);opacity:0}to{transform:none;opacity:1}}
+.tile span{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:#9fd0cd}
+.ghost{margin-top:28px;background:none;color:var(--ivory);border:1px solid var(--gold);padding:10px 26px;border-radius:30px}
+/* timeline */
+.sec{padding:84px 20px;max-width:720px;margin:0 auto}
+.sec h3{margin:0 0 6px;font-size:clamp(2rem,6vw,3rem);color:var(--deep);line-height:1.2}
+.tl{position:relative;text-align:left;margin:34px auto 0;max-width:520px;padding-left:46px}
+.tl::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--teal));transform:scaleY(0);transform-origin:top;transition:transform 1.8s ease}
+.tl.in::before{transform:scaleY(1)}
+.ev{position:relative;padding:0 0 34px}
+.ev::before{content:"";position:absolute;left:-40px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--ivory);border:3px solid var(--gold)}
+.ev small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.ev h4{margin:2px 0;font-size:1.5rem;color:var(--deep)}
+.ev p{margin:0;color:var(--muted);font-size:.92rem}
+.pan{margin-top:6px;padding:14px;border:1px solid #cfe3e1;background:var(--mint);border-radius:8px;font-size:.85rem;color:var(--muted);text-align:center}
+/* venue */
+.venue{background:var(--mint);padding:84px 20px}
+.vg{max-width:980px;margin:0 auto;display:grid;gap:36px;align-items:center}
+@media(min-width:820px){.vg{grid-template-columns:1fr 1fr;text-align:left}}
+.venue h3{margin:0 0 10px;font-size:clamp(2rem,6vw,3.1rem);line-height:1.2;color:var(--deep)}
+.venue h4{margin:10px 0 2px;font-size:1.5rem;color:var(--teal)}
+.venue .addr{margin:0 0 18px;color:var(--muted)}
+.cta{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;padding:12px 26px;border-radius:30px;font-weight:600}
+.note{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.ring{position:relative;width:min(80vw,400px);aspect-ratio:1;margin:0 auto}
+.ring::before{content:"";position:absolute;inset:-12px;border-radius:50%;border:2px dashed var(--gold)}
+@media(prefers-reduced-motion:no-preference){.ring::before{animation:spin 40s linear infinite reverse}}
+.ring div{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:4px solid #fff;box-shadow:0 10px 30px rgba(11,63,71,.3);background:#cde}
+.ring iframe{width:100%;height:100%;border:0}
+/* closing */
+.close{position:relative;background:var(--deep);color:var(--ivory);padding:100px 20px 80px;overflow:hidden}
+.close h3{margin:8px 0;font-size:clamp(2rem,7vw,3.5rem);line-height:1.2;color:var(--gold)}
+.close p{color:#cfe8e5;max-width:520px;margin:8px auto}
+.close .love{font-size:1.6rem;font-style:italic;color:var(--ivory)}
+.again{margin-top:22px;background:none;border:0;border-bottom:1px solid var(--gold);color:var(--ivory);padding:4px 2px}
+footer{background:#082e35;color:#8fbab8;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;padding:14px}
+/* reveal motion */
+@media(prefers-reduced-motion:no-preference){
+.rv{opacity:0;transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s);transform:translateY(26px)}
+.rv[data-from=left]{transform:translateX(-50px)}.rv[data-from=right]{transform:translateX(50px)}.rv[data-from=zoom]{transform:scale(.85)}
+.rv.in{opacity:1;transform:none}
+.wipe{clip-path:inset(0 100% 0 0);transition:clip-path 1.6s cubic-bezier(.7,0,.2,1) var(--d,0s)}
+.wipe.in{clip-path:inset(-10% -5% -10% -5%)}
+}
+@media(prefers-reduced-motion:reduce){.cover{transition-duration:.01s}}
+</style>
+</head>
+<body data-lang="kn" class="lock">
+
+<div id="intro">
+<p class="tag"><span class="kn">ಮದುವೆಯ ಮಮತೆಯ ಕರೆಯೋಲೆ</span><span class="en">A wedding invitation</span></p>
+<div class="book" id="book" role="button" tabindex="0" aria-label="Open the card">
+<div class="inner">
+<div class="om">ॐ</div>
+<small><span class="kn">ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ</span><span class="en">Shri Ganeshaya Namah</span></small>
+<h2 class="disp"><span class="kn">ಗಿರೀಶ್<br>&amp;<br>ಅಂಬಿಕಾ</span><span class="en">Girish<br>&amp;<br>Ambika</span></h2>
+<small><span class="kn">೨೮ ಡಿಸೆಂಬರ್ ೨೦೨೬</span><span class="en">28 December 2026</span></small>
+</div>
+<div class="cover">
+<div class="face front"><div class="medal"><b>ॐ</b><span class="disp"><span class="kn">ಶುಭ ವಿವಾಹ</span><span class="en">Shubha Vivaha</span></span></div></div>
+<div class="face back"></div>
+</div>
+</div>
+<button class="opener" id="open"><span class="kn">ಕರೆಯೋಲೆ ತೆರೆಯಿರಿ</span><span class="en">Open the card</span></button>
+<button id="skip"><span class="kn">ಬಿಟ್ಟುಬಿಡಿ</span><span class="en">Skip</span></button>
+</div>
+<button id="music" hidden><span class="kn">ಸಂಗೀತ</span><span class="en">Music</span> <b id="mst">off</b></button>
+<audio id="aud" loop preload="none" src="assets/music.mp3"></audio>
+
+<header>
+<span class="brand disp"><span class="kn">ಗಿರೀಶ್ & ಅಂಬಿಕಾ</span><span class="en">Girish & Ambika</span></span>
+<nav><a href="#wedding"><span class="kn">ವಿವಾಹ</span><span class="en">The wedding</span></a><a href="#venue"><span class="kn">ಸ್ಥಳ</span><span class="en">The venue</span></a></nav>
+<span><button id="lang">English</button><button id="replay">↺</button></span>
+</header>
+
+<main>
+<section class="hero">
+<div class="in">
+<div class="mono disp rv" data-from="zoom"><i></i><u></u>G&amp;A</div>
+<p class="eyebrow rv" style="--d:.1s"><span class="kn">ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ</span><span class="en">Shri Ganeshaya Namah</span></p>
+<p class="lead rv" style="--d:.2s"><span class="kn">ಕುಲದೇವತಾ ಅನುಗ್ರಹದಿಂದ ಮತ್ತು ಗುರು-ಹಿರಿಯರ ಆಶೀರ್ವಾದದಿಂದ ನಡೆಯುವ ಶುಭ ವಿವಾಹಕ್ಕೆ ನಿಮ್ಮನ್ನು ಪ್ರೀತಿಯಿಂದ ಆಹ್ವಾನಿಸುತ್ತೇವೆ</span><span class="en">With the grace of our deities and the blessings of our elders, we lovingly invite you to the wedding of</span></p>
+<h2 class="names disp wipe" style="--d:.4s"><span class="kn">ಗಿರೀಶ್</span><span class="en">Girish</span></h2>
+<p class="sub rv" style="--d:.7s" data-from="left"><span class="kn">ಚಿ. ಜೆ. ಗಿರೀಶ್ · ಶ್ರೀಮತಿ ಯಂಕಮ್ಮ ಮತ್ತು ಶ್ರೀ ಜಂಬಾನಳ್ಳಿ ಸಣ್ಣಕ್ಕೆಪ್ಪ ಇವರ ಜ್ಯೇಷ್ಠ ಸುಪುತ್ರ<br>ಹೊಸಪೇಟೆ, ವಿಜಯನಗರ ಜಿಲ್ಲೆ</span><span class="en">Eldest son of Smt. Yankamma and Sri Jambanalli Sannakkeppa<br>Hosapete, Vijayanagara district</span></p>
+<div class="heart rv" style="--d:.9s" data-from="zoom">♥</div>
+<h2 class="names disp wipe" style="--d:1.1s"><span class="kn">ಅಂಬಿಕಾ</span><span class="en">Ambika</span></h2>
+<p class="sub rv" style="--d:1.4s" data-from="right"><span class="kn">ಚಿ.ಕು.ಸೌ.ಕಾಂ. ಲಕ್ಷ್ಮಿ (ಅಂಬಿಕಾ) · ಶ್ರೀಮತಿ ಲಕ್ಷ್ಮಿ ಮತ್ತು ಶ್ರೀ ಮರಿ ದುರ್ಗಪ್ಪ ಇವರ ಜ್ಯೇಷ್ಠ ಸುಪುತ್ರಿ<br>ಹೊಸಪೇಟೆ, ವಿಜಯನಗರ ಜಿಲ್ಲೆ</span><span class="en">Chi. Sau. Kam. Lakshmi (Ambika), eldest daughter of Smt. Lakshmi and Sri Mari Durgappa<br>Hosapete, Vijayanagara district</span></p>
+<div class="date disp rv" style="--d:1.6s"><span class="kn">ಸೋಮವಾರ, ೨೮ ಡಿಸೆಂಬರ್ ೨೦೨೬</span><span class="en">Monday, 28 December 2026</span></div>
+<a class="hint rv" style="--d:1.8s" href="#wedding"><span class="kn">ಸಮಯ ಮತ್ತು ಸ್ಥಳ ↓</span><span class="en">Scroll for timings &amp; venue ↓</span></a>
+</div>
+</section>
+
+<section class="dark" id="wedding">
+<p class="eyebrow rv" style="color:#9fd0cd"><span class="kn">ಒಂದು ಬಂಧ, ಜೀವನಪೂರ್ತಿ</span><span class="en">One promise. A lifetime together.</span></p>
+<h3 class="disp rv"><span class="kn">ಸುಂದರ ದಿನ, ಅಮರ ಬಂಧ.</span><span class="en">A beautiful day, an everlasting bond.</span></h3>
+<p class="rv"><span class="kn">ನಿಮ್ಮೊಂದಿಗೆ ಆಚರಿಸಲು ಕ್ಷಣಗಣನೆ</span><span class="en">Counting the moments until we celebrate with you</span></p>
+<div class="count rv" data-from="zoom">
+<div class="tile"><b id="d">00</b><span class="kn">ದಿನ</span><span class="en">days</span></div>
+<div class="tile"><b id="h">00</b><span class="kn">ಗಂಟೆ</span><span class="en">hours</span></div>
+<div class="tile"><b id="m">00</b><span class="kn">ನಿಮಿಷ</span><span class="en">minutes</span></div>
+<div class="tile"><b id="s">00</b><span class="kn">ಸೆಕೆಂಡ್</span><span class="en">seconds</span></div>
+</div>
+<button class="ghost rv" id="cal"><span class="kn">ದಿನಾಂಕ ಉಳಿಸಿ +</span><span class="en">Save the date +</span></button>
+</section>
+
+<section class="sec">
+<h3 class="disp rv"><span class="kn">ಕಾರ್ಯಕ್ರಮಗಳು</span><span class="en">The celebrations</span></h3>
+<div class="tl rv" id="tl">
+<div class="ev"><small><span class="kn">ರವಿವಾರ, ೨೭ ಡಿಸೆಂಬರ್ ೨೦೨೬</span><span class="en">Sunday, 27 December 2026</span></small><h4 class="disp"><span class="kn">ಶ್ರೀ ಗುರುದೇವತಾ ಕಾರ್ಯ</span><span class="en">Sri Gurudevata Karya</span></h4><p><span class="kn">ಮಾರ್ಗಶಿರ ಮಾಸ, ಕೃಷ್ಣ ಪಕ್ಷ, ಚತುರ್ಥಿ</span><span class="en">Margashira Masa, Krishna Paksha, Chaturthi</span></p></div>
+<div class="ev"><small><span class="kn">ಸೋಮವಾರ, ೨೮ ಡಿಸೆಂಬರ್ ೨೦೨೬ · ಮಧ್ಯಾಹ್ನ ೧೨:೦೫ – ೧೨:೨೦</span><span class="en">Monday, 28 December 2026 · 12:05 – 12:20 PM</span></small><h4 class="disp"><span class="kn">ವಿವಾಹ ಮುಹೂರ್ತ</span><span class="en">Vivaha Muhurta</span></h4><p><span class="kn">ಅಭಿಜಿತ್ ಲಗ್ನ · ಮಾಂಗಲ್ಯಧಾರಣೆ ಮತ್ತು ಅಕ್ಷತಾರೋಪಣ<br>ಮಾರ್ಗಶಿರ ಮಾಸ, ಕೃಷ್ಣ ಪಕ್ಷ, ಪಂಚಮಿ</span><span class="en">Abhijit Lagna · Mangalyadharane &amp; Akshataropana<br>Margashira Masa, Krishna Paksha, Panchami</span></p></div>
+</div>
+<div class="pan rv"><span class="kn">ಶಾಲಿವಾಹನ ಶಕೆ ೧೯೪೮, ಪರಭಾವ ನಾಮ ಸಂವತ್ಸರ, ಹೇಮಂತ ಋತು</span><span class="en">Shalivahana Shaka 1948 · Parabhava Samvatsara · Hemanta Ritu</span></div>
+</section>
+
+<section class="venue" id="venue">
+<div class="vg">
+<div class="rv" data-from="left">
+<p class="eyebrow"><span class="kn">ನಮ್ಮ ಹೊಸ ಅಧ್ಯಾಯ ಇಲ್ಲಿ ಆರಂಭ</span><span class="en">Where our next chapter begins</span></p>
+<h3 class="disp"><span class="kn">ದೇವರ ಸನ್ನಿಧಿಯಲ್ಲಿ ಒಂದಾಗುವ ಸ್ಥಳ</span><span class="en">A sacred place to come together</span></h3>
+<h4 class="disp"><span class="kn">ಶ್ರೀ ಚಿತ್ತವಾಡ್ಗಿ ಆಂಜನೇಯಸ್ವಾಮಿ ದೇವಸ್ಥಾನ</span><span class="en">Sri Chittavadgi Anjaneya Swamy Devasthana</span></h4>
+<p class="addr"><span class="kn">ಚಿತ್ತವಾಡ್ಗಿ, ಹೊಸಪೇಟೆ<br>ವಿಜಯನಗರ ಜಿಲ್ಲೆ</span><span class="en">Chittavadgi, Hosapete<br>Vijayanagara district</span></p>
+<a class="cta" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Chittavadgi+Anjaneya+Swamy+Temple+Hosapete+Vijayanagara&travelmode=driving"><span class="kn">ದಾರಿ ತೋರಿಸಿ →</span><span class="en">Get directions →</span></a>
+<span class="note"><span class="kn">ದಾರಿ Google Maps ನಲ್ಲಿ ತೆರೆಯುತ್ತದೆ</span><span class="en">Directions open in Google Maps</span></span>
+</div>
+<div class="rv" data-from="right" style="--d:.2s">
+<div class="ring"><div><iframe title="Venue map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Chittavadgi+Anjaneya+Swamy+Temple+Hosapete+Vijayanagara&amp;z=14&amp;output=embed"></iframe></div></div>
+<span class="note"><span class="kn">ನಮ್ಮ ಸಂಭ್ರಮಕ್ಕೆ ನಿಮ್ಮ ಪಯಣ</span><span class="en">Your journey to our celebration</span></span>
+</div>
+</div>
+</section>
+
+<section class="close">
+<p class="eyebrow rv" style="color:#9fd0cd"><span class="kn">ನಿಮ್ಮೊಂದಿಗೆ ಸಂತೋಷ ಇಮ್ಮಡಿ</span><span class="en">The joy will be greater with you</span></p>
+<h3 class="disp rv"><span class="kn">ನಿಮ್ಮ ಉಪಸ್ಥಿತಿಯೇ ನಮ್ಮ ಆಶೀರ್ವಾದ</span><span class="en">Your presence is our blessing</span></h3>
+<p class="rv"><span class="kn">ಜರುಗುವಂತೆ ಗುರು-ಹಿರಿಯರು ನಿಶ್ಚಯಿಸಿದ್ದಾರೆ. ತಾವು ಸಕುಟುಂಬ ಸಪರಿವಾರ ಸಮೇತರಾಗಿ ಆಗಮಿಸಿ, ನೂತನ ವಧು-ವರರನ್ನು ಆಶೀರ್ವದಿಸಬೇಕೆಂದು ವಿನಂತಿ.</span><span class="en">Our elders have fixed this auspicious day. We request you to join us with family and bless the newly-weds.</span></p>
+<p class="love disp rv"><span class="kn">ಎರಡೂ ಕುಟುಂಬಗಳ ಪ್ರೀತಿಯೊಂದಿಗೆ</span><span class="en">With love, both families</span></p>
+<p class="rv"><span class="kn">ಶ್ರೀಮತಿ ಯಂಕಮ್ಮ ಮತ್ತು ಶ್ರೀ ಜಂಬಾನಳ್ಳಿ ಸಣ್ಣಕ್ಕೆಪ್ಪ<br>ಹೊಸಪೇಟೆ, ವಿಜಯನಗರ ಜಿಲ್ಲೆ</span><span class="en">Smt. Yankamma and Sri Jambanalli Sannakkeppa<br>Hosapete, Vijayanagara district</span></p>
+<button class="again rv" id="again"><span class="kn">ಆಮಂತ್ರಣವನ್ನು ಮತ್ತೊಮ್ಮೆ ನೋಡಿ ↺</span><span class="en">Experience the invitation again ↺</span></button>
+</section>
+</main>
+<footer><span class="kn">ಶುಭ ಆರಂಭ, ದೇವರ ಕೃಪೆಯಿಂದ</span><span class="en">A beautiful beginning, by the grace of God</span></footer>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},B=document.body,intro=$('#intro');
+var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* falling petals */
+if(!calm){var cs=['#c2273d','#e04a5f','#f2b632','#ffffff','#f08c0e'];
+for(var i=0;i<22;i++){var p=document.createElement('span');p.className='petal';var z=9+Math.random()*10;
+p.style.cssText='left:'+Math.random()*100+'vw;width:'+z+'px;height:'+z*1.3+'px;background:'+cs[i%cs.length]+';--t:'+(10+Math.random()*9)+'s;--w:-'+Math.random()*14+'s;--dx:'+(Math.random()*160-80)+'px';
+document.body.appendChild(p);}}
+/* language */
+$('#lang').onclick=function(){var k=B.getAttribute('data-lang')==='kn'?'en':'kn';B.setAttribute('data-lang',k);document.documentElement.lang=k;this.textContent=k==='kn'?'English':'ಕನ್ನಡ';};
+/* music (optional assets/music.mp3) */
+var aud=$('#aud'),mb=$('#music'),on=false;
+aud.addEventListener('canplay',function(){mb.hidden=false;});
+aud.addEventListener('error',function(){mb.hidden=true;});
+function setM(v){on=v;$('#mst').textContent=v?'on':'off';if(v){aud.play().catch(function(){on=false;$('#mst').textContent='off';});}else aud.pause();}
+mb.onclick=function(){setM(!on)};
+/* reveal */
+var items=[].slice.call(document.querySelectorAll('.rv,.wipe'));
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15}):null;
+function play(){items.forEach(function(e){e.classList.remove('in');if(io){io.unobserve(e);io.observe(e);}else e.classList.add('in');});}
+/* intro: open the card, then the page */
+var opened=false;
+function finish(){intro.classList.add('done');B.classList.remove('lock');window.scrollTo(0,0);play();setTimeout(function(){if(intro.classList.contains('done'))intro.hidden=true;},1100);}
+function openCard(){if(opened)return;opened=true;$('#book').classList.add('opened');$('#open').style.visibility='hidden';aud.load();aud.play().then(function(){on=true;$('#mst').textContent='on';}).catch(function(){});setTimeout(finish,2900);}
+$('#open').onclick=openCard;$('#book').onclick=openCard;
+$('#book').onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openCard();}};
+$('#skip').onclick=function(){opened=true;finish();};
+function restart(){window.scrollTo(0,0);opened=false;intro.hidden=false;$('#book').classList.remove('opened');$('#open').style.visibility='';void intro.offsetWidth;intro.classList.remove('done');B.classList.add('lock');items.forEach(function(e){e.classList.remove('in');});}
+$('#replay').onclick=restart;$('#again').onclick=restart;
+/* flip countdown to 12:05 PM IST, 28 Dec 2026 */
+var t=new Date('2026-12-28T12:05:00+05:30').getTime(),last={};
+function tick(){var x=Math.max(0,t-Date.now()),v={d:Math.floor(x/864e5),h:Math.floor(x%864e5/36e5),m:Math.floor(x%36e5/6e4),s:Math.floor(x%6e4/1e3)};
+for(var k in v){var s=String(v[k]).padStart(2,'0'),el=$('#'+k);if(last[k]!==s){el.textContent=s;if(last[k]!==undefined&&!calm){el.classList.remove('flip');void el.offsetWidth;el.classList.add('flip');}last[k]=s;}}}
+tick();setInterval(tick,1000);
+/* save the date (.ics) */
+$('#cal').onclick=function(){
+var s='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Wedding//EN\r\nBEGIN:VEVENT\r\nUID:girish-ambika-2026@wedding\r\nDTSTAMP:20261219T000000Z\r\nDTSTART:20261228T063500Z\r\nDTEND:20261228T085000Z\r\nSUMMARY:Girish & Ambika Wedding\r\nLOCATION:Sri Chittavadgi Anjaneya Swamy Devasthana\\, Chittavadgi\\, Hosapete\r\nEND:VEVENT\r\nEND:VCALENDAR';
+var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));a.download='girish-ambika-wedding.ics';document.body.appendChild(a);a.click();a.remove();};
+})();
+</script>
+</body>
+</html>
